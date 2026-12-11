@@ -2,9 +2,6 @@
 
 发奋努力中的菜鸟程序员。
 
-> 如果你有好的开源项目和点子，并且缺一个菜鸟后端的话，不妨叫上我试试。
->
-> QQ：1320291471
 ### 📚 My Blog Address
 
 | 掘金                                                | CSDN                                          |
@@ -19,9 +16,6 @@
 ### 🎉 Project and Result
 
 [![](https://github-readme-stats.vercel.app/api/pin/?username=ZHENFENG13&repo=My-Blog-layui)](https://github.com/ZHENFENG13/My-Blog-layui)
-
-长大疫情动态微信小程序
-[项目成果展示](https://juejin.cn/pin/6844910569309356039)
 
 > More projects are under development
 
