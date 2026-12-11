@@ -8,14 +8,10 @@
 | --------------------------------------------------- | --------------------------------------------- |
 | [点我直达](https://juejin.cn/user/3350967172733063) | [点我直达](https://blog.csdn.net/qq_39809458) |
 
-### 🌈 My Github State
-![Linn Github State](https://github-readme-stats.vercel.app/api?username=Linn-cn&show_icons=true&count_private=true)
-### 📊 Most Used Languages
-![Top Langs ](https://github-readme-stats.vercel.app/api/top-langs?username=Linn-cn)
 
 ### 🎉 Project and Result
 
-[![](https://github-readme-stats.vercel.app/api/pin/?username=ZHENFENG13&repo=My-Blog-layui)](https://github.com/ZHENFENG13/My-Blog-layui)
+![](https://github-readme-stats.vercel.app/api/pin/?username=ZHENFENG13&repo=My-Blog-layui)](https://github.com/ZHENFENG13/My-Blog-layui)
 
 > More projects are under development
 
