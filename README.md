@@ -10,8 +10,7 @@
 
 
 ### 🎉 Project and Result
-
-![](https://github-readme-stats.vercel.app/api/pin/?username=ZHENFENG13&repo=My-Blog-layui)](https://github.com/ZHENFENG13/My-Blog-layui)
+[My-Blog-layui](https://github.com/ZHENFENG13/My-Blog-layui)
 
 > More projects are under development
 
